@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270">
   <title>Small tools. Clear ideas.</title>
-  <desc>A potato in a blue panel waves hello.</desc>
+  <desc>A smiling potato stretches one arm out and waves with the other.</desc>
   <style>
     svg {
       --canvas: #f3f5fa;
@@ -11,6 +11,8 @@
       --panel: #e7edff;
       --grid: #bdcaff;
       --skin: #f7d197;
+      --highlight: #ffe3b5;
+      --dimple: #a8753f;
       --skin-ink: #523919;
       --cheek: #eeb183;
       --boot: #223baf;
@@ -24,13 +26,16 @@
     .label { fill: var(--muted); font: 600 14px ui-monospace, monospace; letter-spacing: 2.8px; }
     .heading { font-size: 58px; font-weight: 600; letter-spacing: -2.6px; word-spacing: .05em; }
     .serif { font: italic 71px Georgia, serif; letter-spacing: -3px; word-spacing: .035em; }
-    .skin { fill: var(--skin); stroke: var(--skin-ink); stroke-width: 3; }
+    .skin { fill: var(--skin); stroke: var(--skin-ink); stroke-width: 3; stroke-linejoin: round; }
+    .ground { fill: var(--grid); opacity: .58; }
+    .highlight { fill: none; stroke: var(--highlight); stroke-width: 5; stroke-linecap: round; }
+    .dimple { fill: var(--dimple); }
     .face { fill: var(--skin-ink); }
     .cheek { fill: var(--cheek); }
     .line { fill: none; stroke: var(--skin-ink); stroke-width: 3; stroke-linecap: round; }
     .boot { fill: var(--boot); }
     .spark { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-    .wave { transform-origin: 743px 145px; }
+    .wave { transform-origin: 744px 146px; }
     .eyes { transform-box: fill-box; transform-origin: center; }
 
     @media (prefers-color-scheme: dark) {
@@ -78,24 +83,36 @@
   <text class="ink heading" x="49" y="132">Small tools.</text>
   <text class="accent serif" x="47" y="207">Clear ideas.</text>
 
-  <path class="spark" d="M617 80v22m-11-11h22m165 77v18m-9-9h18"/>
-  <path class="spark" d="M798 82c0 8 4 12 12 12-8 0-12 4-12 12 0-8-4-12-12-12 8 0 12-4 12-12Z"/>
+  <path class="spark" d="M618 78v20m-10-10h20m168 88v16m-8-8h16"/>
+  <path class="spark" d="M810 66c0 7 4 11 11 11-7 0-11 4-11 11 0-7-4-11-11-11 7 0 11-4 11-11Z"/>
 
-  <path class="line" d="M671 149c-16 7-26 3-32-3"/>
+  <ellipse class="ground" cx="701" cy="213" rx="57" ry="7"/>
+
+  <g class="arm-rest">
+    <path class="skin" d="M656 135c-9 10-18 16-28 17l-5-5c-3-3-7 0-5 4l2 3-7-1c-4-1-7 3-4 7 5 7 14 8 22 4 12-2 23-8 33-18Z"/>
+    <path class="line" d="M619 157q4 0 6 3"/>
+  </g>
+
   <g class="wave">
-    <path class="line" d="M741 145q24-2 34-32"/>
-    <path class="skin" d="M771 115c-5-3-7-8-5-11 1-2 4-1 6 1-1-8 1-15 4-14 3 0 2 7 3 12 2-5 5-9 7-7 3 2 0 9-3 15-2 6-7 8-12 4Z"/>
+    <path class="skin" d="M741 140c10-1 19-9 24-20-4-3-7-7-7-12 0-4 4-5 6-2l3 4c-1-8 1-18 5-18s3 8 3 14c4-7 8-10 11-7 3 2-1 10-4 16-2 5-6 9-10 11-6 14-16 24-29 26Z"/>
+    <path class="line" d="M767 113q6 0 8 5"/>
   </g>
 
-  <path class="line" d="M685 181v19m36-19v19"/>
-  <path class="boot" d="M686 197c-11-2-22 1-23 7-1 5 7 7 17 6 6 0 10-3 10-6 0-4-1-6-4-7Zm35 0c11-2 22 1 23 7 1 5-7 7-17 6-6 0-10-3-10-6 0-4 1-6 4-7Z"/>
-  <path class="skin" d="M697 70c-27 4-45 38-47 62-2 28 11 49 34 55 21 5 50-2 62-20 13-21 7-52-4-73-10-18-27-27-45-24Z"/>
-  <path class="line" d="M667 117l3-6m5-11 4-5m48 68-4 4"/>
-  <circle class="cheek" cx="674" cy="147" r="6"/>
-  <circle class="cheek" cx="726" cy="145" r="6"/>
+  <path class="line" d="M682 179q-3 10-4 20m45-20q4 10 5 20"/>
+  <path class="boot" d="M680 197c-11-2-23 2-24 8-1 5 7 7 17 6 7 0 11-3 11-7 0-3-1-6-4-7Zm46 0c11-2 23 2 24 8 1 5-7 7-17 6-7 0-11-3-11-7 0-3 1-6 4-7Z"/>
+
+  <path class="skin" d="M694 70c-17-2-30 7-37 21-7 11-7 20-13 31-7 16-4 34 8 47 12 13 29 19 47 18 26-1 48-11 55-29 7-18 1-31-4-45-5-13-8-28-21-36-12-7-24-5-35-7Z"/>
+  <path class="highlight" d="M666 96q8-11 22-13"/>
+  <circle class="dimple" cx="671" cy="114" r="2.5"/>
+  <circle class="dimple" cx="662" cy="127" r="2"/>
+  <circle class="dimple" cx="726" cy="166" r="2.5"/>
+  <circle class="dimple" cx="733" cy="160" r="1.75"/>
+
+  <circle class="cheek" cx="672" cy="147" r="7"/>
+  <circle class="cheek" cx="728" cy="147" r="7"/>
   <g class="face eyes">
-    <ellipse cx="686" cy="134" rx="3.5" ry="5.6"/>
-    <ellipse cx="714" cy="132" rx="3.5" ry="5.6"/>
+    <ellipse cx="686" cy="133" rx="4" ry="5.6"/>
+    <ellipse cx="714" cy="131" rx="4" ry="5.6"/>
   </g>
-  <path class="line" d="M693 145q7 8 14-1"/>
+  <path class="line" d="M692 146q7 8 15-1"/>
 </svg>
