@@ -1,0 +1,101 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270">
+  <title>Small tools. Clear ideas.</title>
+  <desc>A potato in a blue panel waves hello.</desc>
+  <style>
+    svg {
+      --canvas: #f3f5fa;
+      --edge: #dae1ee;
+      --ink: #171d2d;
+      --muted: #4a5872;
+      --accent: #2849d8;
+      --panel: #e7edff;
+      --grid: #bdcaff;
+      --skin: #f7d197;
+      --skin-ink: #523919;
+      --cheek: #eeb183;
+      --boot: #223baf;
+      font-family: system-ui, sans-serif;
+    }
+    .canvas { fill: var(--canvas); stroke: var(--edge); }
+    .panel { fill: var(--panel); }
+    .grid { stroke: var(--grid); }
+    .ink { fill: var(--ink); }
+    .accent { fill: var(--accent); }
+    .label { fill: var(--muted); font: 600 14px ui-monospace, monospace; letter-spacing: 2.8px; }
+    .heading { font-size: 58px; font-weight: 600; letter-spacing: -2.6px; word-spacing: .05em; }
+    .serif { font: italic 71px Georgia, serif; letter-spacing: -3px; word-spacing: .035em; }
+    .skin { fill: var(--skin); stroke: var(--skin-ink); stroke-width: 3; }
+    .face { fill: var(--skin-ink); }
+    .cheek { fill: var(--cheek); }
+    .line { fill: none; stroke: var(--skin-ink); stroke-width: 3; stroke-linecap: round; }
+    .boot { fill: var(--boot); }
+    .spark { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .wave { transform-origin: 743px 145px; }
+    .eyes { transform-box: fill-box; transform-origin: center; }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --canvas: #171d2a;
+        --edge: #354057;
+        --ink: #edf2ff;
+        --muted: #a4b2cb;
+        --accent: #a5b8ff;
+        --panel: #202c53;
+        --grid: #394b83;
+        --boot: #a5b8ff;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .wave { animation: wave 1.15s 360ms ease-in-out; }
+      svg:not(:target) .eyes { animation: blink 340ms 1.55s ease-in-out; }
+    }
+
+    @keyframes wave {
+      28%, 72% { transform: rotate(-15deg); }
+      50% { transform: rotate(12deg); }
+    }
+
+    @keyframes blink {
+      47%, 53% { transform: scaleY(.18); }
+    }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path class="grid" d="M23 0H0V23" fill="none"/>
+    </pattern>
+    <clipPath id="stage">
+      <rect x="554" y="24" width="300" height="222" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect class="canvas" x=".5" y=".5" width="879" height="269" rx="28"/>
+  <rect class="panel" x="554" y="24" width="300" height="222" rx="26"/>
+  <rect x="554" y="24" width="300" height="222" fill="url(#grid)" clip-path="url(#stage)"/>
+
+  <text class="label" x="52" y="57">PROGRAMMISTPOTATO</text>
+  <text class="ink heading" x="49" y="132">Small tools.</text>
+  <text class="accent serif" x="47" y="207">Clear ideas.</text>
+
+  <path class="spark" d="M617 80v22m-11-11h22m165 77v18m-9-9h18"/>
+  <path class="spark" d="M798 82c0 8 4 12 12 12-8 0-12 4-12 12 0-8-4-12-12-12 8 0 12-4 12-12Z"/>
+
+  <path class="line" d="M671 149c-16 7-26 3-32-3"/>
+  <g class="wave">
+    <path class="line" d="M741 145q24-2 34-32"/>
+    <path class="skin" d="M771 115c-5-3-7-8-5-11 1-2 4-1 6 1-1-8 1-15 4-14 3 0 2 7 3 12 2-5 5-9 7-7 3 2 0 9-3 15-2 6-7 8-12 4Z"/>
+  </g>
+
+  <path class="line" d="M685 181v19m36-19v19"/>
+  <path class="boot" d="M686 197c-11-2-22 1-23 7-1 5 7 7 17 6 6 0 10-3 10-6 0-4-1-6-4-7Zm35 0c11-2 22 1 23 7 1 5-7 7-17 6-6 0-10-3-10-6 0-4 1-6 4-7Z"/>
+  <path class="skin" d="M697 70c-27 4-45 38-47 62-2 28 11 49 34 55 21 5 50-2 62-20 13-21 7-52-4-73-10-18-27-27-45-24Z"/>
+  <path class="line" d="M667 117l3-6m5-11 4-5m48 68-4 4"/>
+  <circle class="cheek" cx="674" cy="147" r="6"/>
+  <circle class="cheek" cx="726" cy="145" r="6"/>
+  <g class="face eyes">
+    <ellipse cx="686" cy="134" rx="3.5" ry="5.6"/>
+    <ellipse cx="714" cy="132" rx="3.5" ry="5.6"/>
+  </g>
+  <path class="line" d="M693 145q7 8 14-1"/>
+</svg>

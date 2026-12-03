@@ -1,0 +1,65 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224">
+  <title>Recall flashcard preview</title>
+  <desc>A flashcard reveals its answer, rows and columns.</desc>
+  <style>
+    svg {
+      --canvas: #eef4ed;
+      --edge: #d3e2d5;
+      --ink: #1b3224;
+      --muted: #41624f;
+      --surface: #fff;
+      --tint: #e1eee0;
+      --accent: #2d6549;
+      font-family: system-ui, sans-serif;
+    }
+    .canvas { fill: var(--canvas); stroke: var(--edge); }
+    .surface { fill: var(--surface); stroke: var(--edge); }
+    .tint { fill: var(--tint); }
+    .ink { fill: var(--ink); }
+    .accent { fill: var(--accent); }
+    .muted { fill: var(--muted); }
+    .edge { stroke: var(--edge); }
+    .mono { font: 650 12px ui-monospace, monospace; letter-spacing: 2px; }
+    .headline { font-size: 43px; font-weight: 600; letter-spacing: -1.7px; word-spacing: .035em; }
+    .question { font-size: 21px; font-weight: 600; letter-spacing: -.5px; }
+    .answer-copy { font-size: 20px; font-weight: 560; }
+    .counter { font: 600 13px ui-monospace, monospace; }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --canvas: #17241d;
+        --edge: #344a3c;
+        --ink: #e4f1e7;
+        --muted: #aac5b4;
+        --surface: #202f26;
+        --tint: #31483b;
+        --accent: #a6d9b8;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .answer { animation: reveal 620ms 650ms cubic-bezier(.22, 1, .36, 1) both; }
+    }
+
+    @keyframes reveal {
+      from { transform: translateY(8px); opacity: 0; }
+    }
+  </style>
+
+  <rect class="canvas" x=".5" y=".5" width="879" height="223" rx="24"/>
+  <text class="accent mono" x="44" y="57">REVIEW SESSION</text>
+  <text class="ink headline" x="42" y="113">Think.</text>
+  <text class="ink headline" x="42" y="163">Then reveal.</text>
+
+  <rect class="tint" x="461" y="29" width="365" height="154" rx="19" transform="rotate(2 643 106)"/>
+  <rect class="surface" x="450.5" y="36.5" width="364" height="152" rx="19"/>
+  <text class="muted mono" x="473" y="66">WEB BASICS</text>
+  <text class="muted counter" x="788" y="66" text-anchor="end">07 / 12</text>
+  <text class="ink question" x="473" y="99">What does CSS Grid lay out?</text>
+  <path class="edge" d="M473 114h317" fill="none"/>
+  <g class="answer">
+    <rect class="tint" x="473" y="126" width="317" height="42" rx="10"/>
+    <path d="m485 147 4 4 8-8" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="accent answer-copy" x="507" y="154">Rows and columns.</text>
+  </g>
+</svg>
