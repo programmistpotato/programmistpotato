@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270">
   <title>Small tools. Clear ideas.</title>
-  <desc>A smiling potato stretches one arm out and waves with the other.</desc>
+  <desc>A smiling potato bobs and blinks inside a blue panel.</desc>
   <style>
     svg {
       --canvas: #f3f5fa;
@@ -15,7 +15,6 @@
       --dimple: #a8753f;
       --skin-ink: #523919;
       --cheek: #eeb183;
-      --boot: #223baf;
       font-family: system-ui, sans-serif;
     }
     .canvas { fill: var(--canvas); stroke: var(--edge); }
@@ -33,9 +32,7 @@
     .face { fill: var(--skin-ink); }
     .cheek { fill: var(--cheek); }
     .line { fill: none; stroke: var(--skin-ink); stroke-width: 3; stroke-linecap: round; }
-    .boot { fill: var(--boot); }
     .spark { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-    .wave { transform-origin: 744px 146px; }
     .eyes { transform-box: fill-box; transform-origin: center; }
 
     @media (prefers-color-scheme: dark) {
@@ -47,18 +44,16 @@
         --accent: #a5b8ff;
         --panel: #202c53;
         --grid: #394b83;
-        --boot: #a5b8ff;
       }
     }
 
     @media (prefers-reduced-motion: no-preference) {
-      svg:not(:target) .wave { animation: wave 1.15s 360ms ease-in-out; }
+      svg:not(:target) .mascot { animation: bob 850ms 240ms ease-in-out; }
       svg:not(:target) .eyes { animation: blink 340ms 1.55s ease-in-out; }
     }
 
-    @keyframes wave {
-      28%, 72% { transform: rotate(-15deg); }
-      50% { transform: rotate(12deg); }
+    @keyframes bob {
+      46% { transform: translateY(-7px); }
     }
 
     @keyframes blink {
@@ -86,33 +81,24 @@
   <path class="spark" d="M618 78v20m-10-10h20m168 88v16m-8-8h16"/>
   <path class="spark" d="M810 66c0 7 4 11 11 11-7 0-11 4-11 11 0-7-4-11-11-11 7 0 11-4 11-11Z"/>
 
-  <ellipse class="ground" cx="701" cy="213" rx="57" ry="7"/>
+  <ellipse class="ground" cx="701" cy="205" rx="50" ry="7"/>
 
-  <g class="arm-rest">
-    <path class="skin" d="M656 135c-9 10-18 16-28 17l-5-5c-3-3-7 0-5 4l2 3-7-1c-4-1-7 3-4 7 5 7 14 8 22 4 12-2 23-8 33-18Z"/>
-    <path class="line" d="M619 157q4 0 6 3"/>
+  <g class="mascot">
+    <g transform="translate(700 127) scale(1.15) translate(-700 -127)">
+      <path class="skin" d="M694 70c-17-2-30 7-37 21-7 11-7 20-13 31-7 16-4 34 8 47 12 13 29 19 47 18 26-1 48-11 55-29 7-18 1-31-4-45-5-13-8-28-21-36-12-7-24-5-35-7Z"/>
+      <path class="highlight" d="M666 96q8-11 22-13"/>
+      <circle class="dimple" cx="671" cy="114" r="2.5"/>
+      <circle class="dimple" cx="662" cy="127" r="2"/>
+      <circle class="dimple" cx="726" cy="166" r="2.5"/>
+      <circle class="dimple" cx="733" cy="160" r="1.75"/>
+
+      <circle class="cheek" cx="672" cy="147" r="7"/>
+      <circle class="cheek" cx="728" cy="147" r="7"/>
+      <g class="face eyes">
+        <ellipse cx="686" cy="133" rx="4" ry="5.6"/>
+        <ellipse cx="714" cy="131" rx="4" ry="5.6"/>
+      </g>
+      <path class="line" d="M692 146q7 8 15-1"/>
+    </g>
   </g>
-
-  <g class="wave">
-    <path class="skin" d="M741 140c10-1 19-9 24-20-4-3-7-7-7-12 0-4 4-5 6-2l3 4c-1-8 1-18 5-18s3 8 3 14c4-7 8-10 11-7 3 2-1 10-4 16-2 5-6 9-10 11-6 14-16 24-29 26Z"/>
-    <path class="line" d="M767 113q6 0 8 5"/>
-  </g>
-
-  <path class="line" d="M682 179q-3 10-4 20m45-20q4 10 5 20"/>
-  <path class="boot" d="M680 197c-11-2-23 2-24 8-1 5 7 7 17 6 7 0 11-3 11-7 0-3-1-6-4-7Zm46 0c11-2 23 2 24 8 1 5-7 7-17 6-7 0-11-3-11-7 0-3 1-6 4-7Z"/>
-
-  <path class="skin" d="M694 70c-17-2-30 7-37 21-7 11-7 20-13 31-7 16-4 34 8 47 12 13 29 19 47 18 26-1 48-11 55-29 7-18 1-31-4-45-5-13-8-28-21-36-12-7-24-5-35-7Z"/>
-  <path class="highlight" d="M666 96q8-11 22-13"/>
-  <circle class="dimple" cx="671" cy="114" r="2.5"/>
-  <circle class="dimple" cx="662" cy="127" r="2"/>
-  <circle class="dimple" cx="726" cy="166" r="2.5"/>
-  <circle class="dimple" cx="733" cy="160" r="1.75"/>
-
-  <circle class="cheek" cx="672" cy="147" r="7"/>
-  <circle class="cheek" cx="728" cy="147" r="7"/>
-  <g class="face eyes">
-    <ellipse cx="686" cy="133" rx="4" ry="5.6"/>
-    <ellipse cx="714" cy="131" rx="4" ry="5.6"/>
-  </g>
-  <path class="line" d="M692 146q7 8 15-1"/>
 </svg>
