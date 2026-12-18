@@ -5,6 +5,11 @@
 
 # Hi, I’m Potato.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hi-ascii.svg#still">
+  <img src="./assets/hi-ascii.svg" width="880" height="300" alt="HI drawn in ASCII characters over night water with a bridge of glowing lamps; next to it: hi, I'm potato, creative developer and designer.">
+</picture>
+
 ## Projects
 
 1. [Recall](https://github.com/programmistpotato/Recall)
