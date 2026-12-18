@@ -3,7 +3,6 @@
   <img src="./assets/hi-ascii.svg" width="880" height="300" alt="HI drawn in ASCII characters over night water with a bridge of glowing lamps; next to it: hi, I'm potato, creative developer and designer.">
 </picture>
 
-# Hi, I’m Potato.
 
 ## Projects
 
