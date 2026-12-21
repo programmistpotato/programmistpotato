@@ -1,9 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/potato.svg#still">
-    <img src="./assets/potato.svg" width="880" height="470" alt="hi, I'm potato: student developer. websites that feel alive. A cat that is half white fur and half dark glass visor floats between a warm gold side and a deep navy side.">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hello-cat.svg#still">
+  <img src="./assets/hello-cat.svg" width="880" height="280" alt="potato, a cat that is half white fur and half dark glass visor with a glowing cat eye, says: hi! I'm potato. student developer. websites that feel alive.">
+</picture>
+
 
 <p align="center">
   <img src="./assets/widgets/stats.svg" width="420" alt="Contributions in the last 12 months">

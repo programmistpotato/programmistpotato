@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280">
   <title>hi! I'm potato</title>
-  <desc>potato, a cat that is half fluffy white fur and half dark glass visor with a glowing almond-shaped cat eye, floats on a soft blue background next to a speech bubble that types: hi! I'm potato. creative developer and designer. websites that feel alive.</desc>
+  <desc>potato, a cat that is half fluffy white fur and half dark glass visor with a glowing almond-shaped cat eye, floats on a soft blue background next to a speech bubble that types: hi! I'm potato. student developer. websites that feel alive.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f8ff"/><stop offset=".55" stop-color="#e1eafc"/><stop offset="1" stop-color="#cbd9f6"/></linearGradient>
     <radialGradient id="ring"><stop offset="0" stop-color="#7ff2ff" stop-opacity=".75"/><stop offset=".45" stop-color="#2fd6ff" stop-opacity=".25"/><stop offset="1" stop-color="#2fd6ff" stop-opacity="0"/></radialGradient>
@@ -48,7 +48,7 @@
     <path d="M318 58h498a26 26 0 0 1 26 26v104a26 26 0 0 1-26 26H318a26 26 0 0 1-26-26v-44l-20-6 20-8V84a26 26 0 0 1 26-26z" fill="#ffffff"/>
   </g>
   <text class="sans type" x="324" y="112" font-size="36" font-weight="800" fill="#141310" letter-spacing="-1.2" style="--d:1s;--n:16;--s:.9s">hi! I'm potato <tspan font-size="30">👋</tspan></text>
-  <text class="mono type" x="326" y="150" font-size="15" fill="#4c5468" style="--d:.9s;--n:29;--s:2.1s">creative developer &amp; designer</text>
+  <text class="mono type" x="326" y="150" font-size="15" fill="#4c5468" style="--d:.9s;--n:17;--s:2.1s">student developer</text>
   <text class="mono type" x="326" y="180" font-size="15" fill="#ff4d1f" style="--d:.9s;--n:26;--s:3.2s">websites that feel alive ✳</text>
   <rect class="caret" x="566" y="168" width="8" height="15" rx="1" fill="#2fc5ec"/>
   <text class="mono mouse" x="900" y="268" font-size="13" fill="#1c2646" fill-opacity=".75">&lt;·^__)~</text>
