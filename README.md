@@ -4,11 +4,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://berrys-cafebar.de">
-    <img src="./assets/berrys-cafebar.svg" width="880" height="550" alt="Screenshot of the Berry's Cafe-Bar website">
+  <a href="https://potato-portfolio-mu.vercel.app/">
+    <img src="./assets/portfolio.svg" width="880" height="550" alt="Screenshot of potato's portfolio website">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://berrys-cafebar.de"><b>Berry's Cafe-Bar · berrys-cafebar.de ↗</b></a>
+  <a href="https://potato-portfolio-mu.vercel.app/"><b>Portfolio · potato-portfolio-mu.vercel.app ↗</b></a>
 </p>
